@@ -1,0 +1,42 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+void pattern(int irow, int icol)
+{
+    int i = 0;
+    int j = 0;
+
+    if (irow < 0)
+    {
+        irow = -irow;
+    }
+    if (icol < 0)
+    {
+        icol = -icol;
+    }
+    for ( i = 1; i <= irow; i++)
+    {
+        for ( j = 1; j <= icol; j++)
+        {
+            if (j <= i)
+            {
+                printf("*\t");
+            }
+            
+        }
+        printf("\n");
+        
+    }
+}
+int main()
+{
+    int ivalue1 = 0;
+    int ivalue2 = 0;
+
+    printf("enter the rows and colums\n");
+    scanf("%d %d",&ivalue1 , &ivalue2);
+
+    pattern(ivalue1,ivalue2);
+
+    return EXIT_SUCCESS;
+}
