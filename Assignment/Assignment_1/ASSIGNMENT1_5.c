@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//  
+//  File Name : Assignment1_5.c
+//  Description : accept one  Number from user and print that number of * on screen
+//  Author : Swaraj Bharat Khopade
+//  Date : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 
