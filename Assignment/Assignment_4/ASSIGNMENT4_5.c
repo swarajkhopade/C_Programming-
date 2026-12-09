@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT4_5.c
+// Description : Used to check whether a given number is divisible by 5
+// Author      : Swaraj Bharat Khopade
+// Date        : 20/10/2026
+//
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
