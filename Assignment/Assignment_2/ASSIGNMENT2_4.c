@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT2_4.c
+// Description : Used to print a given number for a specified frequency
+// Author      : Swaraj Bharat Khopade
+// Date        : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
