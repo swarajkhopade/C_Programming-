@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT2_2.c
+// Description : Used to print '*' on screen a given number of times by decrementing input
+// Author      : Swaraj Bharat Khopade
+// Date        : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 
