@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//  
+//  File Name : Assignment1_1.C
+//  Description : Used to Divide 2 Numbers
+//  Author : Swaraj Bharat Khopade
+//  Date : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 
