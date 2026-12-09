@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT2_3.c
+// Description : Used to print "hello" if number is less than 10, otherwise "demo"
+// Author      : Swaraj Bharat Khopade
+// Date        : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
