@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT3_4.c
+// Description : Used to convert the case of an input alphabet character
+// Author      : Swaraj Bharat Khopade
+// Date        : 19/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 
