@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT3_1.c
+// Description : Used to print the first N even numbers on screen
+// Author      : Swaraj Bharat Khopade
+// Date        : 19/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 
