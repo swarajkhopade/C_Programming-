@@ -1,3 +1,13 @@
+////////////////////////////////////////////////////////////
+//  
+//  File Name : Assignment1_4.c
+//  Description : accept one number and check wheter it is divisible by 5 or not
+//  Author : Swaraj Bharat Khopade
+//  Date : 18/10/2026
+//
+////////////////////////////////////////////////////////////
+
+
 #include<stdio.h>
 #include<stdlib.h>
 #include<stdbool.h>
