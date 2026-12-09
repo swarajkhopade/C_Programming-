@@ -1,3 +1,12 @@
+////////////////////////////////////////////////////////////
+//
+// File Name   : ASSIGNMENT3_3.c
+// Description : Used to display even factors of a given number
+// Author      : Swaraj Bharat Khopade
+// Date        : 19/10/2026
+//
+////////////////////////////////////////////////////////////
+
 #include<stdio.h>
 #include<stdlib.h>
 
